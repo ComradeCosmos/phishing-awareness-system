@@ -6,7 +6,7 @@
 
 ## Project Overview
 
-This repository contains a comprehensive **Phishing Email Detection & Awareness System** developed as part of **Future Interns Cybersecurity Task 2 (2026)**. The project demonstrates professional security awareness training skills through real-world phishing email analysis and employee education.
+This repository contains a comprehensive **Phishing Email Detection & Awareness System** developed as part of **Future Interns Cybersecurity Task 2 (2026)**. It covers phishing email analysis and employee education.
 
 ## Objective
 
@@ -161,16 +161,6 @@ For each email, analyzed:
 - PayPal never asks for passwords via email
 - Check sender domain carefully
 
-## Learning Outcomes
-
-Through this project, I demonstrated:
-- Phishing email analysis skills
-- Email header interpretation
-- Risk assessment methodology
-- Security awareness training development
-- Clear communication of technical concepts
-- Practical prevention strategies
-
 ## Tools & Resources Used
 
 ### Analysis Tools:
@@ -215,20 +205,6 @@ This awareness system can be used for:
 3. **Quick Reference Materials**
    - Red flags checklist
    - Incident response reporting procedures
-
-## Professional Value
-
-### For Organizations:
-- Reduces phishing success rates
-- Lowers data breach risk
-- Improves security culture
-- Provides training framework
-
-### For Security Professionals:
-- Demonstrates analysis skills
-- Shows educational ability
-- Proves practical thinking
-- Portfolio-ready deliverable
 
 ## About This Project
 
